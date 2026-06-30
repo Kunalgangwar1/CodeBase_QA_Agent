@@ -1,0 +1,30 @@
+# Core LLM & Agent Framework
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=1.0.0
+langgraph>=0.2.0
+
+
+# RAG & Vector Store
+faiss-cpu>=1.7.4
+sentence-transformers>=2.7.0
+rank-bm25>=0.2.2
+
+
+# Knowledge Graph
+neo4j>=5.20.0
+
+
+# API
+fastapi>=0.111.0
+uvicorn>=0.30.0
+python-dotenv>=1.0.0
+pydantic>=2.7.0
+
+
+# Code Parsing & Utils
+gitpython>=3.1.43
+requests>=2.31.0
+
+
+
